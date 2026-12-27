@@ -1,18 +1,24 @@
-# React + Vite
+# GridMind, smart city energy for Algeria
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The website of our entry for Huawei Tech4Connect 2026, where it won first place. It shows how a district could share the energy of its solar panels and of floors that turn footsteps into electricity.
 
-Currently, two official plugins are available:
+## What is on the page
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+| Section | What it shows |
+| :-- | :-- |
+| Dashboard | A 48-hour view of solar production, footstep energy and demand, for 15 buildings |
+| Floor | A walking character on a floor of tiles that sink and light up under each step |
+| Power grid | How energy moves between the floor, the panels, the battery and the city |
+| City and battery | 3D models that load only when they are on screen |
+| Map | 20 regions of Algeria, with a score for each season |
 
-## React Compiler
+The dashboard and the map run on example data inside the page. No real building is connected to it.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run it
 
-## Expanding the ESLint configuration
+```bash
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-
-.
+Built with React, Vite, Three.js through React Three Fiber, and Recharts. [docs.tex](docs.tex) describes every component.
